@@ -129,11 +129,11 @@ form.addEventListener("submit", async (event) => {
       forecastCard.classList.add("forecast-card");
 
       forecastCard.innerHTML = `
-<p>${formattedDate}</p>
-  <div>${weatherIcons[weatherCode]}</div>
-  <p>${weatherDescriptions[weatherCode]}</p>
-  <p>${maxTemperature} °C / ${minTemperature} °C</p>
-`;
+      <p>${formattedDate}</p>
+     <div>${weatherIcons[weatherCode]}</div>
+      <p>${weatherDescriptions[weatherCode]}</p>
+     <p>${maxTemperature} °C / ${minTemperature} °C</p>
+      `;
       forecastList.appendChild(forecastCard);
     }
 
